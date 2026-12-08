@@ -337,6 +337,7 @@ $schemaData = [
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="RaggieSoft Nebulae">
   <meta property="og:locale" content="en_US">
+  <meta property="og:logo" content="<?php echo e($cdnBaseUrl); ?>/common/images/favicons/web-app-manifest-512x512.png">
   <meta property="og:title" content="<?php echo e($ogTitle); ?>">
   <meta property="og:description" content="<?php echo e($ogDesc); ?>">
   <meta property="og:url" content="<?php echo e($canonicalUrl); ?>">
