@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Escape Velocity (Ad Astra) — Interactive Short Film & Caelum-IV Planetary Survey",
-    "subtitle": "The 1996 Cosmic Visual Storybook & Planetary Telemetry Archive of the U.S.S. Aethelgard",
+    "subtitle": "The 1996 Cosmic Visual Storybook & Planetary Telemetry Archive of the U.S.S. Ad Astra",
     "artist": "The Stardust Engine",
     "imprint": "Engine Room Records",
     "literaryImprint": "Ocean View Archives",
@@ -17,7 +17,7 @@
     "ogImageHeight": 675,
     "heroImageWidth": 2752,
     "heroImageHeight": 1536,
-    "heroImageAlt": "Widescreen view from inside the open cargo hatch of the star-cruiser U.S.S. Aethelgard looking out onto the purple-sand beach and violet ocean of Caelum-IV. On the left, pilot twin Tyler/Evan Wright stands beside lead guitarist Ryan O'Connell in his custom manual wheelchair at the top of the landing ramp. Beside Ryan, lead vocalist Cassidy O'Connell holds a handheld frequency scanner and points out toward the bay in curiosity. On the right, manager Holly O'Connell stands by the starboard telemetry console with a datapad, keeping clear line-of-sight with her siblings. Outside, lavender bio-silica fronds and giant bioluminescent mushroom canopies frame a sky dominated by the ringed gas giant Vespera, its shepherd moons Lumen and Umbra, and the golden twilight of the orange dwarf star Solis-V.",
+    "heroImageAlt": "Widescreen view from inside the open cargo hatch of the star-cruiser U.S.S. Ad Astra looking out onto the purple-sand beach and violet ocean of Caelum-IV. On the left, pilot twin Tyler/Evan Wright stands beside lead guitarist Ryan O'Connell in his custom manual wheelchair at the top of the landing ramp. Beside Ryan, lead vocalist Cassidy O'Connell holds a handheld frequency scanner and points out toward the bay in curiosity. On the right, manager Holly O'Connell stands by the starboard telemetry console with a datapad, keeping clear line-of-sight with her siblings. Outside, lavender bio-silica fronds and giant bioluminescent mushroom canopies frame a sky dominated by the ringed gas giant Vespera, its shepherd moons Lumen and Umbra, and the golden twilight of the orange dwarf star Solis-V.",
     "links": {
       "listeningRoomFullSuite": "https://music.raggiesoft.com/the-stardust-engine/1996-ad-astra-single/escape-velocity-ad-astra",
       "listeningRoomWarehouseTapes": "https://music.raggiesoft.com/the-stardust-engine/1995-the-warehouse-tapes/escape-velocity-ad-astra",
@@ -32,7 +32,7 @@
   "telemetryBar": [
     {
       "label": "VESSEL REGISTRY",
-      "value": "U.S.S. Aethelgard (Deep-Space Acoustic Survey Cruiser)"
+      "value": "U.S.S. Ad Astra (Deep-Space Acoustic Survey Cruiser)"
     },
     {
       "label": "PRIMARY BODY",
@@ -40,7 +40,7 @@
     },
     {
       "label": "LANDING ZONE",
-      "value": "Caelum-IV (\"Aethelgard's Shore\" / \"Sanctuary\")"
+      "value": "Caelum-IV (\"Ad Astra's Shore\" / \"Sanctuary\")"
     },
     {
       "label": "ORBITAL LOCK",
@@ -60,7 +60,7 @@
       "id": "sensor-crew",
       "code": "SCAN-01",
       "shortLabel": "01 // The Crew (Port to Starboard)",
-      "title": "The Crew of the U.S.S. Aethelgard (Left to Right)",
+      "title": "The Crew of the U.S.S. Ad Astra (Left to Right)",
       "category": "Personnel & Accessibility Telemetry",
       "coordinates": {
         "x": 31,
@@ -70,7 +70,7 @@
       "details": [
         {
           "heading": "Tyler & Evan Wright (Port Bulkhead — Pilot & Co-Pilot)",
-          "body": "Identical twin maternal cousins and the rhythmic engine of The Stardust Engine (drums and bass). Onboard the U.S.S. Aethelgard, Tyler and Evan serve as rotating Pilot and Co-Pilot. In the hatchway on the far left, the off-helm twin braces by the jump-seat harness, keeping a steady hand near Ryan's shoulder as the cargo ramp locks into the shoreline."
+          "body": "Identical twin maternal cousins and the rhythmic engine of The Stardust Engine (drums and bass). Onboard the U.S.S. Ad Astra, Tyler and Evan serve as rotating Pilot and Co-Pilot. In the hatchway on the far left, the off-helm twin braces by the jump-seat harness, keeping a steady hand near Ryan's shoulder as the cargo ramp locks into the shoreline."
         },
         {
           "heading": "Ryan O'Connell (Center-Left Ramp Crest — Lead Guitarist & Safe Person)",
@@ -100,11 +100,11 @@
       "details": [
         {
           "heading": "The Ringed Super-Jovian: Vespera (Kepler-442c)",
-          "body": "Cataloged as Kepler-442c in the Aethelgard navigation logs, Vespera shares a golden-banded silicate and ammonia cloud structure reminiscent of Saturn, but at super-Jovian mass. Its expansive ice-and-dust ring system scatters the light of the system's K-type orange dwarf star (Solis-V) into an eternal, low-glare golden-violet twilight."
+          "body": "Cataloged as Kepler-442c in the Ad Astra navigation logs, Vespera shares a golden-banded silicate and ammonia cloud structure reminiscent of Saturn, but at super-Jovian mass. Its expansive ice-and-dust ring system scatters the light of the system's K-type orange dwarf star (Solis-V) into an eternal, low-glare golden-violet twilight."
         },
         {
           "heading": "The World Beneath Their Feet: Caelum-IV (\"Sanctuary\")",
-          "body": "Colloquially named \"Aethelgard's Shore\" or \"Sanctuary\" by Cassidy, Caelum-IV orbits just outside Vespera's radiation belt in a stable 1:1 synchronous tidal lock. Because it is tidally locked, Vespera never sets—it hangs stationary in the sky over the bay like a silent, permanent guardian."
+          "body": "Colloquially named \"Ad Astra's Shore\" or \"Sanctuary\" by Cassidy, Caelum-IV orbits just outside Vespera's radiation belt in a stable 1:1 synchronous tidal lock. Because it is tidally locked, Vespera never sets—it hangs stationary in the sky over the bay like a silent, permanent guardian."
         },
         {
           "heading": "The Companion Shepherd Moons: Lumen & Umbra",
@@ -134,7 +134,7 @@
         },
         {
           "heading": "Tactile & Sensory Bonus for Ryan's Wheelchair",
-          "body": "Because of the high mineral and brine density supporting these halobacteria, the dark purple sand along the tide line compacts into a firm, high-traction basaltic crust. Ryan's manual wheelchair—fitted with wide-tread pneumatic off-road casters—can roll straight down the Aethelgard's ramp onto the beach without sinking into loose Earth-style quartz sand."
+          "body": "Because of the high mineral and brine density supporting these halobacteria, the dark purple sand along the tide line compacts into a firm, high-traction basaltic crust. Ryan's manual wheelchair—fitted with wide-tread pneumatic off-road casters—can roll straight down the Ad Astra's ramp onto the beach without sinking into loose Earth-style quartz sand."
         }
       ]
     },
@@ -152,7 +152,7 @@
       "details": [
         {
           "heading": "Crystalline Resonance Fronds (Left Shore)",
-          "body": "The towering, lavender fern-like structures lining the left side of the bay are composed of flexible bio-silica. When the gentle tidal breeze passes through them, they don't rustle like dry leaves—they hum in pure, mathematical fifths and octaves, acting as a living biological analog synthesizer pad. When Cassidy sings \"And the stars are singing / A song I understand,\" she is hearing the shoreline harmonize with the Aethelgard's engines."
+          "body": "The towering, lavender fern-like structures lining the left side of the bay are composed of flexible bio-silica. When the gentle tidal breeze passes through them, they don't rustle like dry leaves—they hum in pure, mathematical fifths and octaves, acting as a living biological analog synthesizer pad. When Cassidy sings \"And the stars are singing / A song I understand,\" she is hearing the shoreline harmonize with the Ad Astra's engines."
         },
         {
           "heading": "Canopy Mycelium & Myco-Towers (Right Shore)",
@@ -188,14 +188,14 @@
       "number": "01",
       "title": "The Celestial Mechanics: What is in the Sky?",
       "eyebrow": "ASTROPHYSICS // VESPERA, SOLIS-V & CAELUM-IV",
-      "intro": "To make this exoplanet fit seamlessly into The Stardust Engine canon alongside the U.S.S. Aethelgard, the Twin Moons project, and the lyrics of \"Escape Velocity (Ad Astra),\" the sky above the landing bay is governed by orbital equilibrium and low-sensory peace.",
+      "intro": "To make this exoplanet fit seamlessly into The Stardust Engine canon alongside the U.S.S. Ad Astra, the Twin Moons project, and the lyrics of \"Escape Velocity (Ad Astra),\" the sky above the landing bay is governed by orbital equilibrium and low-sensory peace.",
       "items": [
         {
           "term": "The Ringed Super-Jovian: Vespera (Kepler-442c)",
-          "description": "Cataloged as Kepler-442c in the Aethelgard navigation logs. It isn't Saturn, though it shares a golden-banded silicate and ammonia cloud structure. Vespera is a massive gas giant with an expansive ice-and-dust ring system that scatters the light of the system's K-type orange dwarf star (Solis-V) into a permanent, warm golden-violet twilight."
+          "description": "Cataloged as Kepler-442c in the Ad Astra navigation logs. It isn't Saturn, though it shares a golden-banded silicate and ammonia cloud structure. Vespera is a massive gas giant with an expansive ice-and-dust ring system that scatters the light of the system's K-type orange dwarf star (Solis-V) into a permanent, warm golden-violet twilight."
         },
         {
-          "term": "The World Beneath Their Feet: Caelum-IV (\"Aethelgard's Shore\" / \"Sanctuary\")",
+          "term": "The World Beneath Their Feet: Caelum-IV (\"Ad Astra's Shore\" / \"Sanctuary\")",
           "description": "Rather than an independent planet, the world the family has landed on is the largest outer rocky moon of Vespera, orbiting just outside the gas giant's radiation belt in a stable 1:1 tidal lock. Because it is tidally locked, Vespera never sets—it hangs stationary in the sky over the coastline like a permanent guardian."
         },
         {
@@ -228,7 +228,7 @@
       "items": [
         {
           "term": "Crystalline Resonance Fronds (Left Shore)",
-          "description": "The towering, lavender fern-like structures on the left side of the bay are composed of flexible bio-silica. When the gentle tidal breeze passes through them, they don't rustle like dry leaves—they hum in pure, mathematical fifths and octaves (a literal biological analog synthesizer pad). When Cassidy sings \"And the stars are singing / A song I understand,\" she is hearing the shoreline harmonize with the Aethelgard's engines."
+          "description": "The towering, lavender fern-like structures on the left side of the bay are composed of flexible bio-silica. When the gentle tidal breeze passes through them, they don't rustle like dry leaves—they hum in pure, mathematical fifths and octaves (a literal biological analog synthesizer pad). When Cassidy sings \"And the stars are singing / A song I understand,\" she is hearing the shoreline harmonize with the Ad Astra's engines."
         },
         {
           "term": "Canopy Mycelium & Myco-Towers (Right Shore)",
@@ -287,8 +287,8 @@
       "movementTitle": "Part II: Ignition (Ad Astra)",
       "timecode": "3:45 – 7:50",
       "tempoAndKey": "120 BPM • F# Minor to D Major • Driving 16th-Note Analog Arpeggiator & Gated Snare",
-      "setting": "The Blacksburg Warehouse Dissolving into the Flight Deck of the U.S.S. Aethelgard",
-      "visualTreatment": "As Holly's breaker switch slams home, the corrugated steel walls of the Blacksburg warehouse peel outward into the starfield, revealing the warm amber-and-violet tactical consoles of the U.S.S. Aethelgard. A rapid 120 BPM 16th-note analog sequencer locks in with Tyler's booming gated-reverb acoustic drums and Evan's driving bassline. Crimson thruster light floods the flight deck as the ship climbs through Earth's cloud deck into orbital night. At 7:48—at the peak of the second chorus—Ryan reaches down to his tube amplifier and physically yanks the 1/4-inch instrument cable out of the jack to trigger Main Engine Cutoff (MECO).",
+      "setting": "The Blacksburg Warehouse Dissolving into the Flight Deck of the U.S.S. Ad Astra",
+      "visualTreatment": "As Holly's breaker switch slams home, the corrugated steel walls of the Blacksburg warehouse peel outward into the starfield, revealing the warm amber-and-violet tactical consoles of the U.S.S. Ad Astra. A rapid 120 BPM 16th-note analog sequencer locks in with Tyler's booming gated-reverb acoustic drums and Evan's driving bassline. Crimson thruster light floods the flight deck as the ship climbs through Earth's cloud deck into orbital night. At 7:48—at the peak of the second chorus—Ryan reaches down to his tube amplifier and physically yanks the 1/4-inch instrument cable out of the jack to trigger Main Engine Cutoff (MECO).",
       "directorNotes": "In the real-world 3:00 AM Blacksburg recording session, the mechanical pop and sudden vacuum silence at 7:50 was not a mixing-desk mute—Ryan O'Connell physically pulled the plug on his amplifier mid-take to simulate the violent, breathless transition from rocket thrust to zero-gravity coasting.",
       "audioProductionCue": "Full 1980s progressive arena-rock arrangement: dual arpeggiated analog polysynths, soaring lead vocals, and an authentic mechanical amplifier plug-pull cutoff at 7:50.",
       "lyricsExcerpt": [
@@ -344,8 +344,8 @@
       "movementTitle": "Part IV: Re-entry (The New World)",
       "timecode": "12:15 – 15:33",
       "tempoAndKey": "120 BPM (Harmonic Tide Lock) • A Major9 Sustained Chord • Bio-Silica & Mycelial Resonance",
-      "setting": "Touchdown on Caelum-IV (\"Aethelgard's Shore\" / \"Sanctuary\") under the Rings of Vespera",
-      "visualTreatment": "The U.S.S. Aethelgard settles gently onto the compacted dark-purple basaltic shoreline of Caelum-IV. The aft cargo hatch depressurizes and lowers onto the firm purple sand (`ad-astra-landing.jpg`). Tyler/Evan steadies the port bulkhead; Ryan rolls his manual wheelchair to the top of the ramp without his casters sinking a millimeter; Holly monitors the starboard console; and Cassidy steps beside Ryan with her frequency scanner raised, pointing out toward the bacteriorhodopsin violet waves and the ringed giant Vespera. As the final sustained A-Major-9 synthesizer chord rings out, the lavender bio-silica fronds on the left shore hum back in a pure fifth, and the crimson-and-cyan mycelial veins at Holly's feet pulse in a warm 120 BPM greeting.",
+      "setting": "Touchdown on Caelum-IV (\"Ad Astra's Shore\" / \"Sanctuary\") under the Rings of Vespera",
+      "visualTreatment": "The U.S.S. Ad Astra settles gently onto the compacted dark-purple basaltic shoreline of Caelum-IV. The aft cargo hatch depressurizes and lowers onto the firm purple sand (`ad-astra-landing.jpg`). Tyler/Evan steadies the port bulkhead; Ryan rolls his manual wheelchair to the top of the ramp without his casters sinking a millimeter; Holly monitors the starboard console; and Cassidy steps beside Ryan with her frequency scanner raised, pointing out toward the bacteriorhodopsin violet waves and the ringed giant Vespera. As the final sustained A-Major-9 synthesizer chord rings out, the lavender bio-silica fronds on the left shore hum back in a pure fifth, and the crimson-and-cyan mycelial veins at Holly's feet pulse in a warm 120 BPM greeting.",
       "directorNotes": "The culmination of the 15-minute suite and the visual thesis of the entire RaggieSoft cosmic network: exploration rooted in empathy, accessibility, and wonder rather than conquest.",
       "audioProductionCue": "Shimmering analog synth pads harmonizing with Caelum-IV's bio-silica fifths, fading out on a peaceful, infinite sustained chord.",
       "lyricsExcerpt": [

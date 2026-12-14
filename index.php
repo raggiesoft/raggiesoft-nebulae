@@ -186,7 +186,7 @@ $pageTitle = $isNotFound
     ? 'Page Not Found | RaggieSoft Nebulae'
     : 'Escape Velocity (Ad Astra) | RaggieSoft Nebulae';
 $ogTitle   = 'Escape Velocity (Ad Astra) — Short Film & Survey';
-$ogDesc    = 'Explore the 1996 Escape Velocity (Ad Astra) short film storyboard and Caelum-IV planetary survey aboard the U.S.S. Aethelgard.';
+$ogDesc    = 'Explore the 1996 Escape Velocity (Ad Astra) short film storyboard and Caelum-IV planetary survey aboard the U.S.S. Ad Astra.';
 $canonicalUrl = 'https://nebulae.raggiesoft.com/';
 
 // Unpack top-level sections of `$loreData` into convenient variables for the HTML
@@ -395,13 +395,13 @@ $schemaData = [
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="675">
-  <meta property="og:image:alt" content="<?php echo e($meta['heroImageAlt'] ?? 'The crew of the U.S.S. Aethelgard looking out from the open cargo hatch onto the purple-sand beach and ringed gas giant Vespera on Caelum-IV.'); ?>">
+  <meta property="og:image:alt" content="<?php echo e($meta['heroImageAlt'] ?? 'The crew of the U.S.S. Ad Astra looking out from the open cargo hatch onto the purple-sand beach and ringed gas giant Vespera on Caelum-IV.'); ?>">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="<?php echo e($ogTitle); ?>">
   <meta name="twitter:description" content="<?php echo e($ogDesc); ?>">
   <meta name="twitter:image" content="<?php echo e($ogImageUrl); ?>">
-  <meta name="twitter:image:alt" content="<?php echo e($meta['heroImageAlt'] ?? 'The crew of the U.S.S. Aethelgard looking out from the open cargo hatch onto the purple-sand beach and ringed gas giant Vespera on Caelum-IV.'); ?>">
+  <meta name="twitter:image:alt" content="<?php echo e($meta['heroImageAlt'] ?? 'The crew of the U.S.S. Ad Astra looking out from the open cargo hatch onto the purple-sand beach and ringed gas giant Vespera on Caelum-IV.'); ?>">
 
   <!-- Tints mobile browser address bars to match Cosmic Void dark mode (#0b0914) or LCARS Parchment light mode (#f8f5f0) -->
   <meta name="theme-color" content="#0b0914" media="(prefers-color-scheme: dark)">
@@ -476,7 +476,7 @@ $schemaData = [
   <header class="nebulae-header">
     <div class="nebulae-header-inner">
       <a href="/" class="brand-lockup">
-        <span class="brand-badge">U.S.S. AETHELGARD</span>
+        <span class="brand-badge">U.S.S. AD ASTRA</span>
         <span class="brand-titles">
           <span class="brand-title-main"><span class="brand-title-desktop">Escape Velocity (Ad Astra)</span><span class="brand-title-mobile">Ad Astra</span></span>
           <span class="brand-title-sub">1996 Short Film &amp; Caelum-IV Planetary Survey</span>
@@ -563,7 +563,7 @@ $schemaData = [
         <p class="hero-lead">
           Imagining the 1996 cosmic short film for <a href="<?php echo e($links['stardustPortal'] ?? 'https://stardust.raggiesoft.com'); ?>"><strong>The Stardust Engine</strong></a>’s
           15-minute progressive rock opus, <strong>&ldquo;Escape Velocity (Ad Astra)&rdquo;</strong>—charting the O’Connell &amp; Wright family’s
-          journey from the fluorescent claustrophobia of <em>The Cage</em> to touchdown aboard the <em>U.S.S. Aethelgard</em> on the
+          journey from the fluorescent claustrophobia of <em>The Cage</em> to touchdown aboard the <em>U.S.S. Ad Astra</em> on the
           tidally locked, purple-ocean sanctuary moon <strong>Caelum-IV</strong>.
         </p>
 
@@ -604,7 +604,7 @@ $schemaData = [
         </dl>
       </aside>
 
-      <!-- 16:9 Widescreen U.S.S. Aethelgard Cargo Hatch Viewport with Overlaid Interactive Hotspot Pins -->
+      <!-- 16:9 Widescreen U.S.S. Ad Astra Cargo Hatch Viewport with Overlaid Interactive Hotspot Pins -->
       <figure class="hatch-frame">
         <div class="hatch-status-bar">
           <div class="hatch-status-left">
@@ -620,7 +620,7 @@ $schemaData = [
           <!-- Modern Web Guidance (optimize-image-priority): explicit width and height reserve exact 16:9 space before load to prevent layout shift (CLS = 0) -->
           <img
             src="<?php echo e($heroImageUrl); ?>"
-            alt="<?php echo e($meta['heroImageAlt'] ?? 'The crew of the U.S.S. Aethelgard looking out from the open cargo hatch onto the violet ocean and purple basaltic beach of Caelum-IV under the ringed gas giant Vespera.'); ?>"
+            alt="<?php echo e($meta['heroImageAlt'] ?? 'The crew of the U.S.S. Ad Astra looking out from the open cargo hatch onto the violet ocean and purple basaltic beach of Caelum-IV under the ringed gas giant Vespera.'); ?>"
             width="<?php echo (int) ($meta['heroImageWidth'] ?? 2752); ?>"
             height="<?php echo (int) ($meta['heroImageHeight'] ?? 1536); ?>"
             fetchpriority="high"
@@ -653,8 +653,8 @@ $schemaData = [
         </div>
 
         <figcaption class="hatch-caption">
-          <strong>Act IV Touchdown Frame (12:15 – 15:33):</strong> Looking out from the open aft ramp of the <em>U.S.S. Aethelgard</em> onto
-          Caelum-IV (&ldquo;Aethelgard’s Shore&rdquo;). Left to right: Pilot/Co-Pilot twin <strong>Tyler/Evan Wright</strong>, lead guitarist
+          <strong>Act IV Touchdown Frame (12:15 – 15:33):</strong> Looking out from the open aft ramp of the <em>U.S.S. Ad Astra</em> onto
+          Caelum-IV (&ldquo;Ad Astra’s Shore&rdquo;). Left to right: Pilot/Co-Pilot twin <strong>Tyler/Evan Wright</strong>, lead guitarist
           <strong>Ryan O’Connell</strong> seated in his manual off-road wheelchair at the top of the ramp, lead vocalist
           <strong>Cassidy O’Connell</strong> opening hailing frequencies at 120 BPM, and band manager <strong>Holly O’Connell</strong> logging
           planetary telemetry at the starboard console.
@@ -816,7 +816,7 @@ $schemaData = [
         </h2>
         <p class="section-subtitle">
           To make this exoplanet fit seamlessly into <a href="<?php echo e($links['stardustPortal'] ?? 'https://stardust.raggiesoft.com'); ?>"><em>The Stardust Engine</em></a>
-          canon alongside the <em>U.S.S. Aethelgard</em>, the
+          canon alongside the <em>U.S.S. Ad Astra</em>, the
           <a href="<?php echo e($links['listeningRoomTwinMoons'] ?? 'https://music.raggiesoft.com/the-stardust-engine/2003-sanctuary-zero-g/moon-1-tidal-lock'); ?>"><em>Twin Moons</em></a>
           project, and the lyrics of <a href="<?php echo e($links['listeningRoomFullSuite'] ?? 'https://music.raggiesoft.com/the-stardust-engine/1996-ad-astra-single/escape-velocity-ad-astra'); ?>">&ldquo;Escape Velocity (Ad Astra),&rdquo;</a>
           the science and lore of Caelum-IV reflect <strong>sound, resonance, and low-sensory peace</strong>—the exact polar opposite
@@ -854,7 +854,7 @@ $schemaData = [
           <span>✦ SECOND STAR TO THE RIGHT • IN MEMORIAM: SIR PATRICK STEWART (JULY 13, 1940 – OCTOBER 28, 2026)</span>
         </div>
         <h2 id="dedication-heading">
-          Why the Crew of the <em>Aethelgard</em> Opens Hailing Frequencies Instead of Planting a Flag
+          Why the Crew of the <em>Ad Astra</em> Opens Hailing Frequencies Instead of Planting a Flag
         </h2>
         <p>
           Every starship bridge, LCARS-inspired telemetry console, and tidal-locked horizon across the RaggieSoft network traces back
@@ -900,7 +900,7 @@ $schemaData = [
 
       <div class="fictitious-disclaimer">
         <strong>Fictitious Persons &amp; Entities Disclaimer:</strong> All narrative characters (including Cassidy, Ryan, and Holly O’Connell,
-        and Tyler and Evan Wright), bands (The Stardust Engine), starships (<em>U.S.S. Aethelgard</em>), exoplanets and moons
+        and Tyler and Evan Wright), bands (The Stardust Engine), starships (<em>U.S.S. Ad Astra</em>), exoplanets and moons
         (Vespera / Kepler-442c, Caelum-IV, Lumen, Umbra, Solis-V), universities (including Commonwealth Polytechnic Institute / CPI,
         The Forgers, and The Crucible), corporations (including OmniCorp, Apex Records, Prairie Coachworks, and Sainte-Claire),
         transit agencies (Blue Ridge Transit), in-universe legal filings (including <em>Engine Room Records, LLC</em> and
