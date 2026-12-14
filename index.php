@@ -101,7 +101,7 @@ $analyticsTrackingId = (string) ($settings['analytics']['trackingId'] ?? 'G-P9RG
 // Build full CDN URLs for stylesheets, scripts, JSON lore, and images.
 // Adding `?v=20261118a` is called "cache busting": browsers cache CSS/JS files aggressively,
 // so bumping this version string forces every visitor's browser to fetch fresh files after an update.
-$assetVersion = '20261213a';
+$assetVersion = '20261214b';
 $nebulaeCssUrl = $cdnBaseUrl . '/nebulae/css/nebulae.css?v=' . $assetVersion;
 $nebulaeJsUrl  = $cdnBaseUrl . '/nebulae/js/nebulae.js?v=' . $assetVersion;
 $loreJsonUrl   = $cdnBaseUrl . '/nebulae/json/ad-astra-lore.json';
@@ -303,9 +303,29 @@ $schemaData = [
 // browser as HTML, while inline PHP `echo e(...)` expressions inject escaped values
 // right into HTML attributes and text nodes.
 ?>
+<?php
+$rsNebRawLoc = strtolower(trim(str_replace('_', '-', (string) ($_GET['lang'] ?? $_COOKIE['rs_valdaura_locale'] ?? 'en-us'))));
+$rsNebLocMap = [
+    'en-us' => 'en-US',
+    'x-valdauran' => 'x-valdauran',
+    'fr-ca' => 'fr-CA',
+    'en-gb' => 'en-GB',
+    'en-ca' => 'en-CA',
+    'de' => 'de',
+    'fr' => 'fr',
+    'cs' => 'cs',
+    'la' => 'la',
+];
+$rsNebCode = isset($rsNebLocMap[$rsNebRawLoc]) ? $rsNebRawLoc : 'en-us';
+$rsNebHtmlLang = $rsNebLocMap[$rsNebCode];
+$rsNebNoTranslate = ($rsNebCode === 'x-valdauran');
+?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="<?php echo e($rsNebHtmlLang); ?>" data-site-locale="<?php echo e($rsNebCode); ?>"<?php echo $rsNebNoTranslate ? ' translate="no" class="notranslate"' : ''; ?>>
 <head>
+  <?php if ($rsNebNoTranslate): ?>
+  <meta name="google" content="notranslate">
+  <?php endif; ?>
   <?php if ($analyticsEnabled && $analyticsTrackingId !== ''): ?>
   <!-- Google Analytics (Resolved dynamically from settings.json + fbclid / social click-ID attribution) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=<?php echo e($analyticsTrackingId); ?>"></script>
@@ -442,6 +462,7 @@ $schemaData = [
   </script>
 
   <!-- Deferred Scripts: `defer` downloads JavaScript in parallel without blocking HTML parsing, executing right before DOMContentLoaded -->
+  <script src="<?php echo e($cdnBaseUrl); ?>/common/js/raggiesoft-portal-i18n.js?v=<?php echo e($assetVersion); ?>" defer></script>
   <script src="<?php echo e($networkJsUrl); ?>" defer></script>
   <script src="<?php echo e($nebulaeJsUrl); ?>" defer data-lore-json="<?php echo e($loreJsonUrl); ?>"></script>
 </head>
