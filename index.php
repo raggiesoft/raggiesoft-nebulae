@@ -303,29 +303,9 @@ $schemaData = [
 // browser as HTML, while inline PHP `echo e(...)` expressions inject escaped values
 // right into HTML attributes and text nodes.
 ?>
-<?php
-$rsNebRawLoc = strtolower(trim(str_replace('_', '-', (string) ($_GET['lang'] ?? $_COOKIE['rs_valdaura_locale'] ?? 'en-us'))));
-$rsNebLocMap = [
-    'en-us' => 'en-US',
-    'x-valdauran' => 'x-valdauran',
-    'fr-ca' => 'fr-CA',
-    'en-gb' => 'en-GB',
-    'en-ca' => 'en-CA',
-    'de' => 'de',
-    'fr' => 'fr',
-    'cs' => 'cs',
-    'la' => 'la',
-];
-$rsNebCode = isset($rsNebLocMap[$rsNebRawLoc]) ? $rsNebRawLoc : 'en-us';
-$rsNebHtmlLang = $rsNebLocMap[$rsNebCode];
-$rsNebNoTranslate = ($rsNebCode === 'x-valdauran');
-?>
 <!DOCTYPE html>
-<html lang="<?php echo e($rsNebHtmlLang); ?>" data-site-locale="<?php echo e($rsNebCode); ?>"<?php echo $rsNebNoTranslate ? ' translate="no" class="notranslate"' : ''; ?>>
+<html lang="en-US" data-site-locale="en-us">
 <head>
-  <?php if ($rsNebNoTranslate): ?>
-  <meta name="google" content="notranslate">
-  <?php endif; ?>
   <?php if ($analyticsEnabled && $analyticsTrackingId !== ''): ?>
   <!-- Google Analytics (Resolved dynamically from settings.json + fbclid / social click-ID attribution) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=<?php echo e($analyticsTrackingId); ?>"></script>
