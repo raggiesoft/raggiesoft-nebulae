@@ -442,7 +442,6 @@ $schemaData = [
   </script>
 
   <!-- Deferred Scripts: `defer` downloads JavaScript in parallel without blocking HTML parsing, executing right before DOMContentLoaded -->
-  <script src="<?php echo e($cdnBaseUrl); ?>/common/js/raggiesoft-portal-i18n.js?v=<?php echo e($assetVersion); ?>" defer></script>
   <script src="<?php echo e($networkJsUrl); ?>" defer></script>
   <script src="<?php echo e($nebulaeJsUrl); ?>" defer data-lore-json="<?php echo e($loreJsonUrl); ?>"></script>
 </head>
